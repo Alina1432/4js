@@ -1,0 +1,14 @@
+{
+  "name": "my-papka",
+  "version": "1.0.0",
+  "description": "Це мій проект і тут все супер!",
+  "main": "index.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Alina Hirak",
+  "license": "ISC",
+  "type": "commonjs"
+}
